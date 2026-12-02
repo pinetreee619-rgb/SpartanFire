@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "spartanfire",
+  "version": "${version}",
+  "name": "SpartanFire",
+  "description": "Adds Spartan Weaponry weapons made from Ice and Fire materials.",
+  "authors": ["KreloX"],
+  "contact": {
+    "sources": "https://github.com/pinetreee619-rgb/SpartanFire",
+    "issues": "https://github.com/pinetreee619-rgb/SpartanFire/issues"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "spartanweaponry": ["krelox.spartanfire.SpartanFire"],
+    "client": ["krelox.spartanfire.SpartanFireClient"]
+  },
+  "depends": {
+    "minecraft": "${minecraft_version}",
+    "java": ">=25",
+    "fabricloader": ">=${fabric_loader_version}",
+    "fabric-api": "*",
+    "spartanweaponry": ">=${spartan_weaponry_version}",
+    "iceandfire": ">=2.1.13-beta.14",
+    "rampart": ">=1.1.0"
+  }
+}
