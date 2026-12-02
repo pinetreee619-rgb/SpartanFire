@@ -41,7 +41,7 @@ def releases = [
 releases.each { release ->
     repositories.exclusiveContent {
         forRepository {
-            ivy {
+            repositories.ivy {
                 name = "Release jars for ${release.module}"
                 url = "https://github.com/${release.repo}/releases/download/"
                 patternLayout {

@@ -2,9 +2,11 @@
   "schemaVersion": 1,
   "id": "spartanfire",
   "version": "${version}",
-  "name": "SpartanFire",
+  "name": "Spartan Weaponry: Ice and Fire",
   "description": "Adds Spartan Weaponry weapons made from Ice and Fire materials.",
   "authors": ["KreloX"],
+  "contributors": ["ChaosBuffalo", "ChoglixVT", "dering999", "Juitar", "alebentod"],
+  "icon": "logo.png",
   "contact": {
     "sources": "https://github.com/pinetreee619-rgb/SpartanFire",
     "issues": "https://github.com/pinetreee619-rgb/SpartanFire/issues"
