@@ -48,24 +48,38 @@ Each material is available for each of the 24 weapon types. Durability and attac
 
 ## Weapon types
 
-| Weapon | ID | Weapon | ID |
-| --- | --- | --- | --- |
-| Dagger | `dagger` | Lance | `lance` |
-| Parrying Dagger | `parrying_dagger` | Longbow | `longbow` |
-| Longsword | `longsword` | Heavy Crossbow | `heavy_crossbow` |
-| Katana | `katana` | Throwing Knife | `throwing_knife` |
-| Saber | `saber` | Tomahawk | `tomahawk` |
-| Rapier | `rapier` | Javelin | `javelin` |
-| Greatsword | `greatsword` | Boomerang | `boomerang` |
-| Battle Hammer | `battle_hammer` | Battleaxe | `battleaxe` |
-| Warhammer | `warhammer` | Flanged Mace | `flanged_mace` |
-| Spear | `spear` | Glaive | `glaive` |
-| Halberd | `halberd` | Quarterstaff | `quarterstaff` |
-| Pike | `pike` | Scythe | `scythe` |
+These are the pinned Spartan Weaponry release defaults. For a player with normal base attributes, melee damage before traits and enchantments is the weapon base plus the material attack bonus multiplied by the weapon multiplier. The throwing weapons’ rows give their melee stats.
+
+| Weapon ID | Melee base | Material multiplier | Attacks/sec | Spartan Weaponry traits or ranged behavior |
+| --- | ---: | ---: | ---: | --- |
+| `dagger` | 2.5 | 1 | 2.5 | Throwable, Backstab Damage Bonus |
+| `parrying_dagger` | 2.5 | 1 | 2.5 | Melee Block |
+| `longsword` | 4.5 | 1.5 | 1.4 | Two-Handed I, Sweep I |
+| `katana` | 3.5 | 0.5 | 2 | Two-Handed I, Chest Damage Bonus, Sweep I |
+| `saber` | 3.5 | 0.5 | 1.6 | Damage Absorption, Chest Damage Bonus, Sweep I |
+| `rapier` | 2 | 0.5 | 2.4 | Damage Absorption, Unarmored Damage Bonus |
+| `greatsword` | 4 | 1.5 | 1.4 | Two-Handed II, Reach I, Sweep III |
+| `battle_hammer` | 5 | 2 | 0.8 | Enhanced Knockback, Nauseous Blow, Hammer Slam |
+| `warhammer` | 4 | 1.5 | 1.1 | Two-Handed I, Armor Piercing |
+| `spear` | 5.5 | 0.5 | 1.4 | Reach I |
+| `halberd` | 5 | 1.5 | 1.2 | Two-Handed II, Reach I, Shield Breach |
+| `pike` | 4 | 1 | 1.4 | Two-Handed I, Reach II |
+| `lance` | 4 | 1 | 1 | Reach I, Riding Damage Bonus, Sweep I |
+| `longbow` | — | — | — | Draws and fires arrows |
+| `heavy_crossbow` | — | — | — | Loads and fires bolts |
+| `throwing_knife` | 1.5 | 1 | 2.5 | Throwing Damage Bonus I |
+| `tomahawk` | 2 | 1.5 | 0.9 | Throwing Damage Bonus I |
+| `javelin` | 1.5 | 1 | 1.2 | Throwing Damage Bonus II |
+| `boomerang` | 4 | 1 | 2 | Returning projectile |
+| `battleaxe` | 4 | 2 | 1 | Two-Handed I, Versatile (Axe) |
+| `flanged_mace` | 3 | 1.5 | 1.2 | Undead Damage Bonus |
+| `glaive` | 4 | 1.5 | 1 | Two-Handed I, Reach I, Sweep II |
+| `quarterstaff` | 3 | 1.5 | 1.4 | Two-Handed I, Sweep II |
+| `scythe` | 5 | 1 | 1 | Head Damage Bonus, Decapitate |
 
 ## Version-specific differences
 
 - Base attributes and durability come from the target dependency APIs. Changes to the underlying 26.2 Spartan Weaponry archetypes or Ice and Fire tiers apply to their corresponding SpartanFire variants. Ice and Fire’s separate dragonsteel sword settings govern its own swords.
 - Arrow and bolt traits follow the weapon that launched them, even after the player switches hotbar slots. The old upstream toolkit inferred the weapon from the attacker’s held item at impact.
 - Weapon, recipe and advancement IDs remain stable. Forge-era tag names and file paths have 26.2 equivalents, so a custom 1.20.1 pack referencing the old tags needs the corresponding tag and format changes.
-- The original Forge version bundled its runtime integration through SpartanToolkit. The Fabric addon uses Fabric and Spartan Weaponry APIs directly. SpartanCompat was studied for its material registration and ranged bridge, and its separate NeoForge implementation remains independent.
+- The original Forge version required SpartanToolkit for registration and compatibility. The Fabric addon uses Fabric and Spartan Weaponry APIs directly. SpartanCompat was studied for its material registration and ranged bridge, and its separate NeoForge implementation remains independent.
