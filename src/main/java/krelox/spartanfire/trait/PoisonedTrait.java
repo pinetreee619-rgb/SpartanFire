@@ -1,27 +1,17 @@
 package krelox.spartanfire.trait;
 
-import com.oblivioussp.spartanweaponry.api.WeaponMaterial;
-import krelox.spartanfire.SpartanFire;
-import krelox.spartantoolkit.BetterWeaponTrait;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
-import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.item.ItemStack;
 
-public class PoisonedTrait extends BetterWeaponTrait {
-    public PoisonedTrait() {
-        super("poisoned", SpartanFire.MODID, TraitQuality.POSITIVE);
-        setUniversal();
+final class PoisonedTrait extends FireWeaponTrait {
+    PoisonedTrait() {
+        super("poisoned");
     }
 
     @Override
-    public String getDescription() {
-        return "Poisons foes for 10 seconds";
-    }
-
-    @Override
-    public void onHitEntity(WeaponMaterial material, ItemStack stack, LivingEntity target, LivingEntity attacker, Entity projectile) {
+    protected void applyEffect(ServerLevel level, LivingEntity target, LivingEntity attacker) {
         target.addEffect(new MobEffectInstance(MobEffects.POISON, 200, 2));
     }
 }
