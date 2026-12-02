@@ -110,10 +110,12 @@ def validate_metadata(mod):
     require(dependencies["minecraft"] in {"26.2", "=26.2", "~26.2"}, "Unexpected Minecraft target")
     require({"fabricloader", "fabric-api", "java", "iceandfire", "spartanweaponry"} <= dependencies.keys(),
             "Missing a mandatory Fabric or parent mod dependency")
-    for side in ("main", "client"):
-        for entrypoint in metadata["entrypoints"][side]:
+    for stage in ("spartanweaponry", "client"):
+        entrypoints = metadata["entrypoints"][stage]
+        require(bool(entrypoints), f"Missing {stage} entrypoint")
+        for entrypoint in entrypoints:
             class_name = entrypoint.replace(".", "/") + ".class"
-            require(class_name in mod.paths, f"Missing {side} entrypoint class {entrypoint}")
+            require(class_name in mod.paths, f"Missing {stage} entrypoint class {entrypoint}")
     require(any(path.startswith("LICENSE") for path in mod.paths), "Missing distribution license")
     if icon := metadata.get("icon"):
         require(icon in mod.paths, f"Missing mod icon {icon}")
