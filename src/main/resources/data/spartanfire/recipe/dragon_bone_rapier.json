@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:rapier",
+  "key": {
+    "#": "#iceandfire:repairs/dragonbone",
+    "|": "spartanfire:witherbone_handle"
+  },
+  "pattern": [
+    "  #",
+    "## ",
+    "|# "
+  ],
+  "result": {
+    "id": "spartanfire:dragon_bone_rapier"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "rapier"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:boomerang",
+  "key": {
+    "#": "#iceandfire:repairs/myrmexjungle",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "#PP",
+    "P  ",
+    "P  "
+  ],
+  "result": {
+    "id": "spartanfire:jungle_myrmex_chitin_boomerang"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "boomerang"
+      ]
+    }
+  ]
+}

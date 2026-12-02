@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/flanged_mace",
+  "textures": {
+    "layer0": "spartanfire:item/flamed_dragon_bone_flanged_mace"
+  }
+}

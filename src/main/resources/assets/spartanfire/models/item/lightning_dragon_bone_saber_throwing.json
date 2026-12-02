@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/saber_throwing",
+  "textures": {
+    "layer0": "spartanfire:item/lightning_dragon_bone_saber"
+  }
+}

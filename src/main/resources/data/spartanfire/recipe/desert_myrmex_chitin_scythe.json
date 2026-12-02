@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:scythe",
+  "key": {
+    "#": "#iceandfire:repairs/myrmexdesert",
+    "/": "spartanfire:witherbone_pole"
+  },
+  "pattern": [
+    "## ",
+    "  #",
+    " / "
+  ],
+  "result": {
+    "id": "spartanfire:desert_myrmex_chitin_scythe"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "scythe"
+      ]
+    }
+  ]
+}

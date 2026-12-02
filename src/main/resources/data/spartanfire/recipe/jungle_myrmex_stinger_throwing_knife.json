@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:throwing_knife",
+  "ingredients": [
+    "spartanfire:jungle_myrmex_chitin_throwing_knife",
+    "iceandfire:myrmex_stinger"
+  ],
+  "result": {
+    "id": "spartanfire:jungle_myrmex_stinger_throwing_knife"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "throwing_knife"
+      ]
+    }
+  ]
+}

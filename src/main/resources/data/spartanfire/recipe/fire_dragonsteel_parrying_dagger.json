@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:parrying_dagger",
+  "key": {
+    "#": "#iceandfire:repairs/dragonsteel_fire",
+    "|": "spartanfire:witherbone_handle"
+  },
+  "pattern": [
+    " #",
+    "#|"
+  ],
+  "result": {
+    "id": "spartanfire:fire_dragonsteel_parrying_dagger"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "parrying_dagger"
+      ]
+    }
+  ]
+}

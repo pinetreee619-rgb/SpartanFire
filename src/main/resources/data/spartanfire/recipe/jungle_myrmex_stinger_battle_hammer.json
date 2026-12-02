@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:battle_hammer",
+  "ingredients": [
+    "spartanfire:jungle_myrmex_chitin_battle_hammer",
+    "iceandfire:myrmex_stinger"
+  ],
+  "result": {
+    "id": "spartanfire:jungle_myrmex_stinger_battle_hammer"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "battle_hammer"
+      ]
+    }
+  ]
+}

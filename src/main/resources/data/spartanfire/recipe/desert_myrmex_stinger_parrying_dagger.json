@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:parrying_dagger",
+  "ingredients": [
+    "spartanfire:desert_myrmex_chitin_parrying_dagger",
+    "iceandfire:myrmex_stinger"
+  ],
+  "result": {
+    "id": "spartanfire:desert_myrmex_stinger_parrying_dagger"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "parrying_dagger"
+      ]
+    }
+  ]
+}

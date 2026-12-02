@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:dagger",
+  "ingredients": [
+    "spartanfire:jungle_myrmex_chitin_dagger",
+    "iceandfire:myrmex_stinger"
+  ],
+  "result": {
+    "id": "spartanfire:jungle_myrmex_stinger_dagger"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "dagger"
+      ]
+    }
+  ]
+}

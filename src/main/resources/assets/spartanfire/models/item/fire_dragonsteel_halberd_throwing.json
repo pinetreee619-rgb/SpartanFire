@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/halberd_throwing",
+  "textures": {
+    "layer0": "spartanfire:item/fire_dragonsteel_halberd"
+  }
+}

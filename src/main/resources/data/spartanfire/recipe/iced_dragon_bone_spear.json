@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:spear",
+  "ingredients": [
+    "spartanfire:dragon_bone_spear",
+    "iceandfire:ice_dragon_blood"
+  ],
+  "result": {
+    "id": "spartanfire:iced_dragon_bone_spear"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "spear"
+      ]
+    }
+  ]
+}

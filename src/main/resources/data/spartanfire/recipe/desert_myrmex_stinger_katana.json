@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:katana",
+  "ingredients": [
+    "spartanfire:desert_myrmex_chitin_katana",
+    "iceandfire:myrmex_stinger"
+  ],
+  "result": {
+    "id": "spartanfire:desert_myrmex_stinger_katana"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "katana"
+      ]
+    }
+  ]
+}

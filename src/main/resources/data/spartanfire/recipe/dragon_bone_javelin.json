@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:javelin",
+  "key": {
+    "#": "#iceandfire:repairs/dragonbone",
+    "/": "spartanfire:witherbone_pole"
+  },
+  "pattern": [
+    "/#"
+  ],
+  "result": {
+    "id": "spartanfire:dragon_bone_javelin"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "javelin"
+      ]
+    }
+  ]
+}

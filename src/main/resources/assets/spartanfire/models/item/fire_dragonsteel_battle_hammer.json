@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/battle_hammer",
+  "textures": {
+    "layer0": "spartanfire:item/fire_dragonsteel_battle_hammer"
+  }
+}

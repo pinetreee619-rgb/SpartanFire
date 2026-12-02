@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:flanged_mace",
+  "ingredients": [
+    "spartanfire:dragon_bone_flanged_mace",
+    "iceandfire:lightning_dragon_blood"
+  ],
+  "result": {
+    "id": "spartanfire:lightning_dragon_bone_flanged_mace"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "flanged_mace"
+      ]
+    }
+  ]
+}

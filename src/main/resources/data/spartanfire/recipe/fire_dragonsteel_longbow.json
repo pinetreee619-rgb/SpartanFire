@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:longbow",
+  "key": {
+    "#": "#iceandfire:repairs/dragonsteel_fire",
+    "/": "#c:bones/wither",
+    "|": "spartanfire:witherbone_handle",
+    "~": "#c:strings"
+  },
+  "pattern": [
+    "|/#",
+    "/ ~",
+    "#~~"
+  ],
+  "result": {
+    "id": "spartanfire:fire_dragonsteel_longbow"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "longbow"
+      ]
+    }
+  ]
+}

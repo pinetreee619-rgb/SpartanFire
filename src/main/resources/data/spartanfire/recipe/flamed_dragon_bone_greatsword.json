@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:greatsword",
+  "ingredients": [
+    "spartanfire:dragon_bone_greatsword",
+    "iceandfire:fire_dragon_blood"
+  ],
+  "result": {
+    "id": "spartanfire:flamed_dragon_bone_greatsword"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "greatsword"
+      ]
+    }
+  ]
+}

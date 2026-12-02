@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:glaive",
+  "ingredients": [
+    "spartanfire:dragon_bone_glaive",
+    "iceandfire:fire_dragon_blood"
+  ],
+  "result": {
+    "id": "spartanfire:flamed_dragon_bone_glaive"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "glaive"
+      ]
+    }
+  ]
+}

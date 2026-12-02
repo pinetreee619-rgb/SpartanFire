@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:lance",
+  "ingredients": [
+    "spartanfire:dragon_bone_lance",
+    "iceandfire:lightning_dragon_blood"
+  ],
+  "result": {
+    "id": "spartanfire:lightning_dragon_bone_lance"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "lance"
+      ]
+    }
+  ]
+}

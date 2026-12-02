@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:heavy_crossbow",
+  "key": {
+    "#": "#iceandfire:repairs/dragonbone",
+    "D": "minecraft:bow",
+    "H": "minecraft:tripwire_hook",
+    "P": "#minecraft:planks",
+    "|": "spartanfire:witherbone_handle"
+  },
+  "pattern": [
+    "#D#",
+    "PHP",
+    " | "
+  ],
+  "result": {
+    "id": "spartanfire:dragon_bone_heavy_crossbow"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "heavy_crossbow"
+      ]
+    }
+  ]
+}

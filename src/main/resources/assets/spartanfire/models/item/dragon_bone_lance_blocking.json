@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/lance_blocking",
+  "textures": {
+    "layer0": "spartanfire:item/dragon_bone_lance"
+  }
+}

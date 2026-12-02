@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:glaive",
+  "key": {
+    "#": "#iceandfire:repairs/dragonsteel_lightning",
+    "/": "spartanfire:witherbone_pole"
+  },
+  "pattern": [
+    " #",
+    " #",
+    " /"
+  ],
+  "result": {
+    "id": "spartanfire:lightning_dragonsteel_glaive"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "glaive"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/battle_hammer_throwing",
+  "textures": {
+    "layer0": "spartanfire:item/desert_myrmex_stinger_battle_hammer"
+  }
+}

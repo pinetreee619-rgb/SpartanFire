@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/battleaxe_blocking",
+  "textures": {
+    "layer0": "spartanfire:item/flamed_dragon_bone_battleaxe"
+  }
+}

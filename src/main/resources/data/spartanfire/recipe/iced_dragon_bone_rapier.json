@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:rapier",
+  "ingredients": [
+    "spartanfire:dragon_bone_rapier",
+    "iceandfire:ice_dragon_blood"
+  ],
+  "result": {
+    "id": "spartanfire:iced_dragon_bone_rapier"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "rapier"
+      ]
+    }
+  ]
+}

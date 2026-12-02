@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:pike",
+  "key": {
+    "#": "#iceandfire:repairs/dragonsteel_ice",
+    "/": "spartanfire:witherbone_pole"
+  },
+  "pattern": [
+    "#",
+    "/",
+    "/"
+  ],
+  "result": {
+    "id": "spartanfire:ice_dragonsteel_pike"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "pike"
+      ]
+    }
+  ]
+}

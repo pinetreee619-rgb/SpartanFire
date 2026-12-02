@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:flanged_mace",
+  "key": {
+    "#": "#iceandfire:repairs/myrmexjungle",
+    "/": "#c:bones/wither",
+    "|": "spartanfire:witherbone_handle"
+  },
+  "pattern": [
+    " ##",
+    " /#",
+    "|  "
+  ],
+  "result": {
+    "id": "spartanfire:jungle_myrmex_chitin_flanged_mace"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "flanged_mace"
+      ]
+    }
+  ]
+}

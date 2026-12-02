@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "spartanfire:witherbone_handle",
+  "ingredients": [
+    "#c:bones/wither",
+    "#c:strings"
+  ],
+  "result": {
+    "id": "spartanfire:witherbone_handle"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:pike",
+  "ingredients": [
+    "spartanfire:dragon_bone_pike",
+    "iceandfire:ice_dragon_blood"
+  ],
+  "result": {
+    "id": "spartanfire:iced_dragon_bone_pike"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "pike"
+      ]
+    }
+  ]
+}

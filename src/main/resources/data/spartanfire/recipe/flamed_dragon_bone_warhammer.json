@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:warhammer",
+  "ingredients": [
+    "spartanfire:dragon_bone_warhammer",
+    "iceandfire:fire_dragon_blood"
+  ],
+  "result": {
+    "id": "spartanfire:flamed_dragon_bone_warhammer"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "warhammer"
+      ]
+    }
+  ]
+}

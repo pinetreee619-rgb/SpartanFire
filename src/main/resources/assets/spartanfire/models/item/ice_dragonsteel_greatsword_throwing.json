@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/greatsword_throwing",
+  "textures": {
+    "layer0": "spartanfire:item/ice_dragonsteel_greatsword"
+  }
+}

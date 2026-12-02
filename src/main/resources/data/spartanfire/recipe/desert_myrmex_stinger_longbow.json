@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:longbow",
+  "ingredients": [
+    "spartanfire:desert_myrmex_chitin_longbow",
+    "iceandfire:myrmex_stinger"
+  ],
+  "result": {
+    "id": "spartanfire:desert_myrmex_stinger_longbow"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "longbow"
+      ]
+    }
+  ]
+}

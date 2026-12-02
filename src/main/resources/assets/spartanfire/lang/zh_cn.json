@@ -283,5 +283,9 @@
   "tooltip.spartanfire.trait.poisoned": "剧毒",
   "tooltip.spartanfire.trait.poisoned.desc": "攻击敌人造成 10 秒中毒",
   "tooltip.spartanfire.trait.shocked": "雷击",
-  "tooltip.spartanfire.trait.shocked.desc": "击中目标时召唤闪电打击目标"
+  "tooltip.spartanfire.trait.shocked.desc": "击中目标时召唤闪电打击目标",
+  "tooltip.spartanfire.trait.fire_dragon_damage_bonus.desc": "+4.0 火龙克制",
+  "tooltip.spartanfire.trait.ice_dragon_damage_bonus.desc": "+4.0 冰龙克制",
+  "tooltip.spartanfire.trait.flamed.desc": "击中目标时点燃并击退目标",
+  "tooltip.spartanfire.trait.iced.desc": "击中目标时冻结目标 10 秒"
 }

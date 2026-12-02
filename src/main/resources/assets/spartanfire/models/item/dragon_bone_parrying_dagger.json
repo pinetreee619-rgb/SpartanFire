@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/parrying_dagger",
+  "textures": {
+    "layer0": "spartanfire:item/dragon_bone_parrying_dagger"
+  }
+}

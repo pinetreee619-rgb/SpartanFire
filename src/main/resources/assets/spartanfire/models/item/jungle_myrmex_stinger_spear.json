@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/spear",
+  "textures": {
+    "layer0": "spartanfire:item/jungle_myrmex_stinger_spear"
+  }
+}

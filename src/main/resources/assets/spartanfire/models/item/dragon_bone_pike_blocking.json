@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/pike_blocking",
+  "textures": {
+    "layer0": "spartanfire:item/dragon_bone_pike"
+  }
+}

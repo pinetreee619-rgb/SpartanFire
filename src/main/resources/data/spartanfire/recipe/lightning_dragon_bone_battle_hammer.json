@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:battle_hammer",
+  "ingredients": [
+    "spartanfire:dragon_bone_battle_hammer",
+    "iceandfire:lightning_dragon_blood"
+  ],
+  "result": {
+    "id": "spartanfire:lightning_dragon_bone_battle_hammer"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "battle_hammer"
+      ]
+    }
+  ]
+}

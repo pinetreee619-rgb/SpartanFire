@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "spartanfire:witherbone_handle",
+  "ingredients": [
+    "#c:bones/wither",
+    "#c:bones/wither",
+    "#c:bones/wither",
+    "#c:bones/wither",
+    "#minecraft:wool"
+  ],
+  "result": {
+    "id": "spartanfire:witherbone_handle",
+    "count": 4
+  }
+}

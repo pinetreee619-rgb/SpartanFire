@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/flanged_mace_blocking",
+  "textures": {
+    "layer0": "spartanfire:item/ice_dragonsteel_flanged_mace"
+  }
+}

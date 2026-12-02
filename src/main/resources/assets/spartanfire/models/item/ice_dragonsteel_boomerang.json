@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/boomerang",
+  "textures": {
+    "layer0": "spartanfire:item/ice_dragonsteel_boomerang"
+  }
+}

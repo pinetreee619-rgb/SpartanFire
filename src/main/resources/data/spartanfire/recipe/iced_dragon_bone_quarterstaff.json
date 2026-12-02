@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:quarterstaff",
+  "ingredients": [
+    "spartanfire:dragon_bone_quarterstaff",
+    "iceandfire:ice_dragon_blood"
+  ],
+  "result": {
+    "id": "spartanfire:iced_dragon_bone_quarterstaff"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "quarterstaff"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/glaive_blocking",
+  "textures": {
+    "layer0": "spartanfire:item/dragon_bone_glaive"
+  }
+}

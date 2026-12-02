@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:tomahawk",
+  "ingredients": [
+    "spartanfire:dragon_bone_tomahawk",
+    "iceandfire:lightning_dragon_blood"
+  ],
+  "result": {
+    "id": "spartanfire:lightning_dragon_bone_tomahawk"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "tomahawk"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "spartanweaponry:parrying_dagger",
+  "ingredients": [
+    "spartanfire:dragon_bone_parrying_dagger",
+    "iceandfire:lightning_dragon_blood"
+  ],
+  "result": {
+    "id": "spartanfire:lightning_dragon_bone_parrying_dagger"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "parrying_dagger"
+      ]
+    }
+  ]
+}

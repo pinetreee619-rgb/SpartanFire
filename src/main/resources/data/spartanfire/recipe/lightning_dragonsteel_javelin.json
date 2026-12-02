@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:javelin",
+  "key": {
+    "#": "#iceandfire:repairs/dragonsteel_lightning",
+    "/": "spartanfire:witherbone_pole"
+  },
+  "pattern": [
+    "/#"
+  ],
+  "result": {
+    "id": "spartanfire:lightning_dragonsteel_javelin"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "javelin"
+      ]
+    }
+  ]
+}

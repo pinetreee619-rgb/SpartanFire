@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/halberd",
+  "textures": {
+    "layer0": "spartanfire:item/desert_myrmex_stinger_halberd"
+  }
+}

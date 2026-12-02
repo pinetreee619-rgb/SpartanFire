@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spartanweaponry:longsword",
+  "key": {
+    "#": "#iceandfire:repairs/dragonsteel_lightning",
+    "|": "spartanfire:witherbone_handle"
+  },
+  "pattern": [
+    " # ",
+    " # ",
+    "#|#"
+  ],
+  "result": {
+    "id": "spartanfire:lightning_dragonsteel_longsword"
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "spartanweaponry:type_disabled",
+      "disabled": [
+        "longsword"
+      ]
+    }
+  ]
+}

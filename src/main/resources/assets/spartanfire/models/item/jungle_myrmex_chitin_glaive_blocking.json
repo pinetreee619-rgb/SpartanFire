@@ -1,0 +1,6 @@
+{
+  "parent": "spartanweaponry:item/base/glaive_blocking",
+  "textures": {
+    "layer0": "spartanfire:item/jungle_myrmex_chitin_glaive"
+  }
+}
