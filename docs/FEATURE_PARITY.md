@@ -1,8 +1,8 @@
 # Feature parity and inventory
 
-The comparison uses KreloX’s SpartanFire `1.20.1` branch at `f11f9f47b9b4c82d2c04c159170332ac85c6b821`, which identifies itself as version 2.1.0. This checklist tracks implementation. The [testing report](TESTING.md) records which behaviors have been exercised.
+The comparison uses KreloX’s SpartanFire `1.20.1` branch at `f11f9f47b9b4c82d2c04c159170332ac85c6b821`, which identifies itself as version 2.1.0. The 26.3 port builds on the Fabric 26.2 branch and preserves its item and recipe IDs. The [testing report](TESTING.md) records which behaviors have been exercised.
 
-| Upstream feature | Fabric 26.2 implementation |
+| Upstream feature | Fabric 26.3 implementation |
 | --- | --- |
 | 264 weapons and two crafting components | Same material and weapon ID matrix, registered as `spartanfire:<material>_<weapon>`. Components remain `witherbone_handle` and `witherbone_pole`. |
 | Attack damage, speed, durability, reach, material stats and weapon passives | The 24 Spartan Weaponry factory classes use the corresponding Ice and Fire tiers. Spartan Weaponry supplies weapon-specific stats, modifiers and configurable behavior. |
@@ -79,7 +79,7 @@ These are the pinned Spartan Weaponry release defaults. For a player with normal
 
 ## Version-specific differences
 
-- Base attributes and durability come from the target dependency APIs. Changes to the underlying 26.2 Spartan Weaponry archetypes or Ice and Fire tiers apply to their corresponding SpartanFire variants. Ice and Fire’s separate dragonsteel sword settings govern its own swords.
+- Base attributes and durability come from the target dependency APIs. Changes to the underlying 26.3 Spartan Weaponry archetypes or Ice and Fire tiers apply to their corresponding SpartanFire variants. Ice and Fire’s separate dragonsteel sword settings govern its own swords.
 - Arrow and bolt traits follow the weapon that launched them, even after the player switches hotbar slots. The old upstream toolkit inferred the weapon from the attacker’s held item at impact.
-- Weapon, recipe and advancement IDs remain stable. Forge-era tag names and file paths have 26.2 equivalents, so a custom 1.20.1 pack referencing the old tags needs the corresponding tag and format changes.
+- Weapon, recipe and advancement IDs remain stable. Forge-era tag names and file paths have 26.3 equivalents, so a custom 1.20.1 pack referencing the old tags needs the corresponding tag and format changes.
 - The original Forge version required SpartanToolkit for registration and compatibility. The Fabric addon uses Fabric and Spartan Weaponry APIs directly. SpartanCompat was studied for its material registration and ranged bridge, and its separate NeoForge implementation remains independent.

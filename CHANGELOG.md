@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.1.0+26.3
+
+- Updated the Minecraft, Fabric, Ice and Fire, Spartan Weaponry, Rampart, and Forge Config API Port versions for 26.3.
+- Moved Myrmex damage and lightning swing checks to the 26.3 swing animation API.
+- Updated all 270 recipe unlock criteria to the 26.3 advancement format. The recipes and their IDs carry over from 26.2.
+
 ## 3.0.0+26.2
 
 - Ported SpartanFire 2.1.0 from Forge 1.20.1 to Minecraft 26.2 Fabric using the Vladeezyy dependency ports.
