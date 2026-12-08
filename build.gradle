@@ -29,13 +29,13 @@ repositories {
 def releases = [
     [group: 'com.oblivioussp.spartanweaponry', module: 'spartanweaponry-fabric',
      repo: 'Vladeezyy/spartan-weaponry-1.21', version: spartan_weaponry_version,
-     sha256: '7c9b1a7ff10b3701886940ff54dcb64d3081d03c84474f11d91926afb05a8a5a'],
+     sha256: '669c9ce2602e729003f4e3d5b968172be281489d9c24d11e21aed49a6b5922ab'],
     [group: 'com.github.alexthe666', module: 'iceandfire-fabric',
      repo: 'Vladeezyy/IceAndFire', version: ice_and_fire_version,
-     sha256: 'b4623df44ee80cb61d952c716339acd360f50e80167ebbcf71ef2b9074be564a'],
+     sha256: 'd65084ef60a817bfc68d69a3f337d79e76a98b7504f07f1308ff254e97b4e64a'],
     [group: 'dev.vladeezyy.rampart', module: 'Rampart-fabric',
      repo: 'Vladeezyy/rampart', version: rampart_version,
-     sha256: '5f330493683d54144cb0039f2b3cebe9ccb39442d96e207dbb3f5f4ea5db2682']
+     sha256: '9187931f179c42d0a0a3bd26d2fdf12561eba126c18c38c24a705514b5b4bbd8']
 ]
 
 releases.each { release ->

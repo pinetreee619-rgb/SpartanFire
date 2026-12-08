@@ -115,7 +115,7 @@ public abstract class FireWeaponTrait extends MeleeCallbackWeaponTrait implement
     }
 
     protected static boolean startsAttack(LivingEntity attacker) {
-        return !(attacker instanceof Player player) || player.attackAnim <= 0.2;
+        return !(attacker instanceof Player player) || player.getSwingAnimation(0.0F) <= 0.2;
     }
 
     @Override

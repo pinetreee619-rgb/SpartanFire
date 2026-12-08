@@ -23,7 +23,7 @@
     "fabricloader": ">=${fabric_loader_version}",
     "fabric-api": "*",
     "spartanweaponry": ">=${spartan_weaponry_version}",
-    "iceandfire": ">=2.1.13-beta.14",
+    "iceandfire": ">=2.1.13-beta.18",
     "rampart": ">=1.1.0"
   }
 }
