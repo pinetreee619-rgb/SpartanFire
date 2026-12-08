@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:lightning_dragonsteel_warhammer"
+        "recipes": "spartanfire:lightning_dragonsteel_warhammer"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

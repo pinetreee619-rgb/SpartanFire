@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:flamed_dragon_bone_spear"
+        "recipes": "spartanfire:flamed_dragon_bone_spear"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

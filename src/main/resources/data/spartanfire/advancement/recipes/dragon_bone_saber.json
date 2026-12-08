@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:dragon_bone_saber"
+        "recipes": "spartanfire:dragon_bone_saber"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

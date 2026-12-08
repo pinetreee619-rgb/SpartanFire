@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:jungle_myrmex_chitin_boomerang"
+        "recipes": "spartanfire:jungle_myrmex_chitin_boomerang"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

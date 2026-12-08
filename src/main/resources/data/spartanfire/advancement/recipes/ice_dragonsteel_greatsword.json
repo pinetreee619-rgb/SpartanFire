@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:ice_dragonsteel_greatsword"
+        "recipes": "spartanfire:ice_dragonsteel_greatsword"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

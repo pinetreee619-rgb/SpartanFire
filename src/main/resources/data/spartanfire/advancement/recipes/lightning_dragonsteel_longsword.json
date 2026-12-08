@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:lightning_dragonsteel_longsword"
+        "recipes": "spartanfire:lightning_dragonsteel_longsword"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

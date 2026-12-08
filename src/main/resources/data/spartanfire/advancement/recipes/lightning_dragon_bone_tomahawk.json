@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:lightning_dragon_bone_tomahawk"
+        "recipes": "spartanfire:lightning_dragon_bone_tomahawk"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

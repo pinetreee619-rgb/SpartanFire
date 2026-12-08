@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:ice_dragonsteel_lance"
+        "recipes": "spartanfire:ice_dragonsteel_lance"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

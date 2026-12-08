@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:ice_dragonsteel_tomahawk"
+        "recipes": "spartanfire:ice_dragonsteel_tomahawk"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

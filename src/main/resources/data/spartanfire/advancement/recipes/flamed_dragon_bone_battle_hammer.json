@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:flamed_dragon_bone_battle_hammer"
+        "recipes": "spartanfire:flamed_dragon_bone_battle_hammer"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

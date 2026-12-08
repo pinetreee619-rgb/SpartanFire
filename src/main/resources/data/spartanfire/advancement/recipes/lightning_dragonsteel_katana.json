@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:lightning_dragonsteel_katana"
+        "recipes": "spartanfire:lightning_dragonsteel_katana"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

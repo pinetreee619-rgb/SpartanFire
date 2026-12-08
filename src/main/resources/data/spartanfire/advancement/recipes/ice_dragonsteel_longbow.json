@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:ice_dragonsteel_longbow"
+        "recipes": "spartanfire:ice_dragonsteel_longbow"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

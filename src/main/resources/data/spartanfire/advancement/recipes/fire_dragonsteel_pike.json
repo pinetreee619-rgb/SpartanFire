@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:fire_dragonsteel_pike"
+        "recipes": "spartanfire:fire_dragonsteel_pike"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

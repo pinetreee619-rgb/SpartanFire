@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:witherbone_pole_from_string"
+        "recipes": "spartanfire:witherbone_pole_from_string"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

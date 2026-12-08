@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:dragon_bone_battleaxe"
+        "recipes": "spartanfire:dragon_bone_battleaxe"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

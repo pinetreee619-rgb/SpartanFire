@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:iced_dragon_bone_greatsword"
+        "recipes": "spartanfire:iced_dragon_bone_greatsword"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:iced_dragon_bone_glaive"
+        "recipes": "spartanfire:iced_dragon_bone_glaive"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

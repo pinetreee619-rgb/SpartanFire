@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:ice_dragonsteel_parrying_dagger"
+        "recipes": "spartanfire:ice_dragonsteel_parrying_dagger"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

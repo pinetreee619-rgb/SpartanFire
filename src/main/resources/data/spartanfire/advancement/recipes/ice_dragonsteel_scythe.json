@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:ice_dragonsteel_scythe"
+        "recipes": "spartanfire:ice_dragonsteel_scythe"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

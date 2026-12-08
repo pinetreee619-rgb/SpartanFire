@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:desert_myrmex_chitin_flanged_mace"
+        "recipes": "spartanfire:desert_myrmex_chitin_flanged_mace"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

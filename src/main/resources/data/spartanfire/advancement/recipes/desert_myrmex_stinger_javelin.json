@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:desert_myrmex_stinger_javelin"
+        "recipes": "spartanfire:desert_myrmex_stinger_javelin"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

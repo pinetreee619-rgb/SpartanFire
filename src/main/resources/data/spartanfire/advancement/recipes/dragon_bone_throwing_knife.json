@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:dragon_bone_throwing_knife"
+        "recipes": "spartanfire:dragon_bone_throwing_knife"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

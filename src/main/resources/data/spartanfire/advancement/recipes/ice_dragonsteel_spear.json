@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:ice_dragonsteel_spear"
+        "recipes": "spartanfire:ice_dragonsteel_spear"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

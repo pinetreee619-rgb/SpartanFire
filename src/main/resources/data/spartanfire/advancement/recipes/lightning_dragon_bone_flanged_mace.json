@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:lightning_dragon_bone_flanged_mace"
+        "recipes": "spartanfire:lightning_dragon_bone_flanged_mace"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

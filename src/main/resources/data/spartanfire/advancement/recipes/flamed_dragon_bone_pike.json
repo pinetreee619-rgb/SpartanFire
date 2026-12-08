@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:flamed_dragon_bone_pike"
+        "recipes": "spartanfire:flamed_dragon_bone_pike"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

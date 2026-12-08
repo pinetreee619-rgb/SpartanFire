@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:witherbone_handle_from_leather"
+        "recipes": "spartanfire:witherbone_handle_from_leather"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

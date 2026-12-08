@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:fire_dragonsteel_javelin"
+        "recipes": "spartanfire:fire_dragonsteel_javelin"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

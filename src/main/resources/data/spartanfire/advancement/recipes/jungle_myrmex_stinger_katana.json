@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:jungle_myrmex_stinger_katana"
+        "recipes": "spartanfire:jungle_myrmex_stinger_katana"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

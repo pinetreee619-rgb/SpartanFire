@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:jungle_myrmex_chitin_longbow"
+        "recipes": "spartanfire:jungle_myrmex_chitin_longbow"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:ice_dragonsteel_glaive"
+        "recipes": "spartanfire:ice_dragonsteel_glaive"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

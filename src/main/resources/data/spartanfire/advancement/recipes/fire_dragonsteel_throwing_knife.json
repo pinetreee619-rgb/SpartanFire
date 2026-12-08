@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:fire_dragonsteel_throwing_knife"
+        "recipes": "spartanfire:fire_dragonsteel_throwing_knife"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

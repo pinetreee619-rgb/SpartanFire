@@ -107,7 +107,7 @@ def validate_metadata(mod):
     metadata = mod.read_json("fabric.mod.json")
     require(metadata["id"] == "spartanfire", "Incorrect mod ID")
     dependencies = metadata["depends"]
-    require(dependencies["minecraft"] in {"26.2", "=26.2", "~26.2"}, "Unexpected Minecraft target")
+    require(dependencies["minecraft"] == "26.3", "Unexpected Minecraft target")
     require({"fabricloader", "fabric-api", "java", "iceandfire", "spartanweaponry"} <= dependencies.keys(),
             "Missing a mandatory Fabric or parent mod dependency")
     for stage in ("spartanweaponry", "client"):
@@ -247,7 +247,12 @@ def validate_recipes(mod, archives):
             require(result.get("count") == 4 and ingredients.count("#c:bones/wither") == bones and wrap in ingredients,
                     f"Wrong bulk recipe for {name}")
         advancement = mod.read_json(advancement_paths[name])
-        require(advancement["rewards"]["recipes"] == [f"spartanfire:{name}"], f"Wrong unlock for {name}")
+        recipe_id = f"spartanfire:{name}"
+        require(advancement["rewards"]["recipes"] == [recipe_id], f"Wrong unlock for {name}")
+        require(advancement["criteria"]["has_the_recipe"] == {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {"recipes": recipe_id},
+        }, f"Invalid recipe-unlocked criterion for {name}")
         require(advancement.get("fabric:load_conditions", []) == conditions, f"Wrong unlock load condition for {name}")
 
 

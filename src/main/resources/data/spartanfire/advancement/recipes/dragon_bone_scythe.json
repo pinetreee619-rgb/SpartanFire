@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:dragon_bone_scythe"
+        "recipes": "spartanfire:dragon_bone_scythe"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

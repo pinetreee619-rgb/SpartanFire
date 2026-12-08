@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:jungle_myrmex_stinger_dagger"
+        "recipes": "spartanfire:jungle_myrmex_stinger_dagger"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

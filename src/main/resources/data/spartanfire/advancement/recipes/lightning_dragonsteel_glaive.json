@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:lightning_dragonsteel_glaive"
+        "recipes": "spartanfire:lightning_dragonsteel_glaive"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

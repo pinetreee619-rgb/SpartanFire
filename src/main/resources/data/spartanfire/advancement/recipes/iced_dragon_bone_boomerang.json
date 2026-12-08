@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:iced_dragon_bone_boomerang"
+        "recipes": "spartanfire:iced_dragon_bone_boomerang"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

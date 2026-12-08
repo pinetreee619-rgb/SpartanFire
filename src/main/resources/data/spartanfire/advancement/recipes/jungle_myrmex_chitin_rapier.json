@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:jungle_myrmex_chitin_rapier"
+        "recipes": "spartanfire:jungle_myrmex_chitin_rapier"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

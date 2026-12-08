@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:lightning_dragon_bone_battleaxe"
+        "recipes": "spartanfire:lightning_dragon_bone_battleaxe"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

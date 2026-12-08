@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:desert_myrmex_chitin_longsword"
+        "recipes": "spartanfire:desert_myrmex_chitin_longsword"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:jungle_myrmex_chitin_heavy_crossbow"
+        "recipes": "spartanfire:jungle_myrmex_chitin_heavy_crossbow"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

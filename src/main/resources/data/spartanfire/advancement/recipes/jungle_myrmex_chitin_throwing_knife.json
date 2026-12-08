@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:jungle_myrmex_chitin_throwing_knife"
+        "recipes": "spartanfire:jungle_myrmex_chitin_throwing_knife"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

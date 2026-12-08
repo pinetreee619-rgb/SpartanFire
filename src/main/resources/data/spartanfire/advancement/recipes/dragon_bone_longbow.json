@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:dragon_bone_longbow"
+        "recipes": "spartanfire:dragon_bone_longbow"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

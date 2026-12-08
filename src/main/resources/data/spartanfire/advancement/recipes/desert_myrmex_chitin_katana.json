@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:desert_myrmex_chitin_katana"
+        "recipes": "spartanfire:desert_myrmex_chitin_katana"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

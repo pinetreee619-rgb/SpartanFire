@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:iced_dragon_bone_quarterstaff"
+        "recipes": "spartanfire:iced_dragon_bone_quarterstaff"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

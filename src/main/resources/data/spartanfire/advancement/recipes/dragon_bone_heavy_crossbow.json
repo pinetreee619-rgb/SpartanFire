@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:dragon_bone_heavy_crossbow"
+        "recipes": "spartanfire:dragon_bone_heavy_crossbow"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

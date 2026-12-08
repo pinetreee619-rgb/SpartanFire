@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "spartanfire:flamed_dragon_bone_lance"
+        "recipes": "spartanfire:flamed_dragon_bone_lance"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
